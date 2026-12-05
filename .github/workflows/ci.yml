@@ -5,9 +5,6 @@ on:
     branches: [ devel, RELEASE_* ]
   pull_request:
     branches: [ devel, RELEASE_* ]
-  # Lets maintainers start a run from the Actions tab. A re-run of a past run
-  # reuses the bioccheck.yml commit it first ran with, so a fresh run is needed
-  # to pick up changes to the reusable workflow.
   workflow_dispatch:
 
 jobs:
