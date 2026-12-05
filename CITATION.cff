@@ -9,7 +9,7 @@ type: software
 license: Artistic-2.0
 title: 'MultiAssayExperiment: Software for the integration of multi-omics experiments
   in Bioconductor'
-version: 1.37.4
+version: 1.41.1
 doi: 10.1158/0008-5472.CAN-17-0344
 abstract: Harmonize data management of multiple experimental assays performed on an
   overlapping set of specimens. It provides a familiar Bioconductor user experience
