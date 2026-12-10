@@ -10,7 +10,7 @@
 #' @return A `logical` value indicating method availability
 #'
 #' @examples
-#' lst <- structure(list(), .Names=character())
+#' lst <- structure(list(), names=character())
 #' hasAssay(lst)
 #'
 #' @export hasAssay

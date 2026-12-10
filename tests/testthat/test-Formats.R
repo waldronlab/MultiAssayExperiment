@@ -37,7 +37,7 @@ test_that("longForm removes empty assays", {
     ## knocking out the GISTIC rows
     emae <- mae[
         structure(
-            .Data = list(1:5, 1:5, 1:5, 0), .Names = names(mae)
+            .Data = list(1:5, 1:5, 1:5, 0), names = names(mae)
         ), , drop = FALSE
     ]
     lemae <- longForm(emae)
