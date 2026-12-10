@@ -20,7 +20,7 @@ It checks the methods tables of the \code{assay} function for the
 specified class of the argument.
 }
 \examples{
-lst <- structure(list(), .Names=character())
+lst <- structure(list(), names=character())
 hasAssay(lst)
 
 }

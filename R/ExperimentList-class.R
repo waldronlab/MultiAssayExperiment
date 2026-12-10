@@ -60,7 +60,7 @@ ExperimentList <- function(...) {
         }
     } else if (!length(listData)) {
         return(new("ExperimentList",
-            S4Vectors::SimpleList(structure(list(), .Names = character())))
+            S4Vectors::SimpleList(structure(list(), names = character())))
         )
     }
     new("ExperimentList", as(listData, "SimpleList"))

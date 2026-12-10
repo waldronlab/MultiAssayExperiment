@@ -22,8 +22,8 @@ test_that("MultiAssayExperiment anyReplicated returns same order", {
     expect_identical(
         showReplicated(obs2),
         list(
-            m = CharacterList(structure(list(), .Names = character(0L))),
-            m3 = CharacterList(structure(list(), .Names = character(0L))),
+            m = CharacterList(structure(list(), names = character(0L))),
+            m3 = CharacterList(structure(list(), names = character(0L))),
             m4 = CharacterList(a = c("A", "B"))
         )
     )
